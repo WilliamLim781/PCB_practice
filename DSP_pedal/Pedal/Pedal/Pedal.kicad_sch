@@ -1863,6 +1863,16 @@
 		)
 		(uuid "2a2e77b8-af86-40e5-b9fb-b461228a1a7a")
 	)
+	(text "look for a 24.576Mhz oscillator/clock footprint\n"
+		(exclude_from_sim no)
+		(at 232.664 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "445a1334-6b25-4728-967f-33dd854092ad")
+	)
 	(text_box "There should also be a SPDT bypass here to skip the buffer and go straight to the outpuut \n"
 		(exclude_from_sim no)
 		(at 31.75 48.26 0)
@@ -3832,6 +3842,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -3937,6 +3948,48 @@
 				(path "/b0d5b0cd-4fd7-4ad7-9859-a5ad1f98f137"
 					(reference "C1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 20.32)
+		(size 20.32 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6446813c-8d43-4156-b40f-dcd1432f4461")
+		(property "Sheetname" "FPGA"
+			(at 45.72 19.6084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FPGA_sch.kicad_sch"
+			(at 45.72 34.8746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Pedal"
+				(path "/b0d5b0cd-4fd7-4ad7-9859-a5ad1f98f137"
+					(page "3")
 				)
 			)
 		)

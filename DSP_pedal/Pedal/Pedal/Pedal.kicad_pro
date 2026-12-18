@@ -416,6 +416,10 @@
     [
       "8b6bd0ec-65f5-48ed-bb31-0ccb92f40b1d",
       "Power"
+    ],
+    [
+      "6446813c-8d43-4156-b40f-dcd1432f4461",
+      "FPGA"
     ]
   ],
   "text_variables": {}
